@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional de Maximiliano Nieto López - Analista de Sistemas y Desarrollador Full-Stack">
+    <meta name="author" content="Maximiliano Nieto López">
+    
+    <title>Maximiliano Nieto López | Analista de Sistemas</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-theme="dark">
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">Maximiliano Nieto López</a>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link">Inicio</a></li>
+                <li><a href="#about" class="nav__link">Sobre mí</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Proyectos</a></li>
+                <li><a href="#experience" class="nav__link">Experiencia</a></li>
+                <li><a href="#education" class="nav__link">Educación</a></li>
+                <li><a href="#contact" class="nav__link">Contacto</a></li>
+            </ul>
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__badge">Analista de Sistemas</span>
+                    <h1 class="hero__title">
+                        Maximiliano <span class="hero__title-accent">Nieto López</span>
+                    </h1>
+                    <p class="hero__subtitle">Full-Stack Developer & Database Specialist</p>
+                    <p class="hero__description">
+                        Especializado en integración de sistemas, optimización de bases de datos y desarrollo de soluciones tecnológicas escalables.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#projects" class="btn btn--primary">Ver proyectos</a>
+                        <a href="assets/cv/CV_Maximiliano_Nieto_Lopez.pdf" class="btn btn--outline" download>Descargar CV</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__image-frame">
+                        <div class="hero__image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section__title">Sobre mí</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p>
+                            Soy <strong>Analista de Sistemas</strong> con experiencia en desarrollo Full-Stack y administración de bases de datos. 
+                            Actualmente me desempeño como <strong>Analista de Soporte para TI</strong> en la <strong>Universidad Nacional de Avellaneda (UNDAV)</strong>, 
+                            donde me especializo en DBA Postgres y desarrollo de herramientas internas.
+                        </p>
+                        <p>
+                            Mi enfoque está en crear soluciones tecnológicas robustas y escalables. Me especializo en integración de sistemas complejos, 
+                            optimización de consultas SQL y desarrollo de aplicaciones con arquitecturas limpias.
+                        </p>
+                        <p>
+                            Actualmente curso la <strong>Licenciatura en Tecnologías</strong> en la Universidad Nacional de La Matanza, 
+                            complementando mi formación con certificaciones en Ciberseguridad y Ciencias de Datos.
+                        </p>
+                    </div>
+                    <div class="about__info">
+                        <div class="about__info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Buenos Aires, Argentina</span>
+                        </div>
+                        <div class="about__info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>maximiliano.nieto@email.com</span>
+                        </div>
+                        <div class="about__info-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span>/in/maximilianonieto</span>
+                        </div>
+                        <div class="about__info-item">
+                            <i class="fab fa-github"></i>
+                            <span>/Lopez-maxi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section__title">Competencias técnicas</h2>
+                <div class="skills__grid">
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Backend</h3>
+                        <div class="skills__list">
+                            <span>PHP</span>
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Frontend</h3>
+                        <div class="skills__list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Bases de Datos</h3>
+                        <div class="skills__list">
+                            <span>PostgreSQL</span>
+                            <span>MySQL</span>
+                            <span>SQL Server</span>
+                            <span>MongoDB</span>
+                            <span>Optimización SQL</span>
+                        </div>
+                    </div>
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">DevOps & Tools</h3>
+                        <div class="skills__list">
+                            <span>Git/GitHub</span>
+                            <span>Docker</span>
+                            <span>Linux</span>
+                            <span>VS Code</span>
+                            <span>Postman</span>
+                        </div>
+                    </div>
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Seguridad</h3>
+                        <div class="skills__list">
+                            <span>Ciberseguridad</span>
+                            <span>Ethical Hacking</span>
+                            <span>OWASP</span>
+                        </div>
+                    </div>
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Data</h3>
+                        <div class="skills__list">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>SQL Analytics</span>
+                            <span>Power BI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section__title">Proyectos</h2>
+                <div class="projects__grid">
+                    <div class="project__card">
+                        <div class="project__image">
+                            <img src="assets/images/projects/tinkuy-preview.jpg" alt="Tinkuy" onerror="this.style.display='none'">
+                            <div class="project__image-fallback">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Tinkuy</h3>
+                            <p class="project__description">
+                                Plataforma de integración de sistemas SIU (Guaraní, Mapuche, Jurumí y Diaguita). 
+                                Unificación de gestión académica en entornos universitarios.
+                            </p>
+                            <div class="project__tech">
+                                <span>PHP</span>
+                                <span>PostgreSQL</span>
+                                <span>REST APIs</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="#" class="project__demo-link" target="_blank">Demo →</a>
+                                <a href="https://github.com/Lopez-maxi/Tinkuy" class="project__repo-link" target="_blank">GitHub →</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project__card">
+                        <div class="project__image">
+                            <img src="assets/images/projects/malusacoffee-preview.jpg" alt="MalusaCoffee" onerror="this.style.display='none'">
+                            <div class="project__image-fallback">
+                                <i class="fas fa-mug-hot"></i>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">MalusaCoffee</h3>
+                            <p class="project__description">
+                                Sitio web para cafetería con catálogo de productos, carrito de compras y panel de administración.
+                            </p>
+                            <div class="project__tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="#" class="project__demo-link" target="_blank">Demo →</a>
+                                <a href="https://github.com/Lopez-maxi/Cafeteria" class="project__repo-link" target="_blank">GitHub →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <h2 class="section__title">Experiencia</h2>
+                <div class="timeline">
+                    <div class="timeline__item">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__date">dic. 2024 — Actualidad</div>
+                        <h3 class="timeline__title">Analista de soporte para TI</h3>
+                        <div class="timeline__company">Universidad Nacional de Avellaneda (UNDAV)</div>
+                        <p class="timeline__description">
+                            DBA Postgres, desarrollo de herramientas internas con PHP, soporte técnico especializado. 
+                            Optimización de consultas SQL y mantenimiento de bases de datos críticas.
+                        </p>
+                        <div class="timeline__skills">
+                            <span>PostgreSQL</span>
+                            <span>PHP</span>
+                            <span>DBA</span>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline__item">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__date">mar. 2024 — feb. 2025</div>
+                        <h3 class="timeline__title">Desarrollador Full-Stack</h3>
+                        <div class="timeline__company">Instituto Tecnológico Beltrán</div>
+                        <p class="timeline__description">
+                            Desarrollo de Sistema de Gestión de Alumnos. Implementación de soluciones integrales con PHP, Bootstrap y MySQL.
+                        </p>
+                        <div class="timeline__skills">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section__title">Formación académica</h2>
+                <div class="education__grid">
+                    <div class="education__card">
+                        <h3 class="education__title">Licenciatura en Tecnologías</h3>
+                        <div class="education__institution">Universidad Nacional de La Matanza</div>
+                        <div class="education__date">2026 — Actualidad · En curso</div>
+                    </div>
+                    <div class="education__card">
+                        <h3 class="education__title">Tecnicatura en Analista de Sistemas</h3>
+                        <div class="education__institution">Instituto Tecnológico Beltrán</div>
+                        <div class="education__date">2021 — 2024 · Promedio: 8</div>
+                    </div>
+                    <div class="education__card">
+                        <h3 class="education__title">Ciberseguridad y Ethical Hacking</h3>
+                        <div class="education__institution">HackerMentor</div>
+                        <div class="education__date">2025</div>
+                    </div>
+                    <div class="education__card">
+                        <h3 class="education__title">Diplomatura en Programación y Ciencias de Datos</h3>
+                        <div class="education__institution">UBA · Exactas</div>
+                        <div class="education__date">2025</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section__title">Contacto</h2>
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <p>Interesado en colaborar en proyectos o explorar oportunidades laborales. Disponible para consultas.</p>
+                        <div class="contact__links">
+                            <a href="#" class="contact__link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a href="#" class="contact__link"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="contact__link"><i class="fas fa-envelope"></i> maximiliano.nieto@email.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Maximiliano Nieto López · Analista de Sistemas</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
